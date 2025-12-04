@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Vital Note</title>
+</head>
+
+<body>
+    <div class="bg-emerald-600 flex flex-col items-center justify-center h-20 shadow-lg/30">
+        <h1 class="text-white font-bold text-2xl">Evolução de Enfermagem</h1>
+        <p class="text-emerald-300 ">Sistema Cefalo-Caudal</p>
+    </div>
+
+    <main class="w-full h-full bg-slate-200 pb-10 flex flex-col">
+
+        <!-- Seção 1: Entrada do paciente -->
+        <section class="w-full pt-10 flex flex-col items-center">
+            <div class="w-90 h-auto bg-white mx-5 shadow-lg/30 rounded-xl p-5 mb-2">
+                <h1 class="text-xl  font-bold" data-section-title="Entrada do paciente">Entrada do paciente:</h1>
+            </div>
+
+            <div class="w-90 h-auto bg-white mx-5 shadow-lg/30 rounded-xl p-5" data-section="entrada">
+                <h1 class="text-xl ">Paciente chegou à unidade</h1>
+                <div class="flex flex-col pt-3" data-subsection="chegada">
+                    <label>
+                        <input type="checkbox" value="Por meios próprios">
+                        por meios próprios
+                    </label>
+                    <label>
+                        <input type="checkbox" value="Trazido pelo SAMU">
+                        trazido pelo SAMU
+                    </label>
+                    <label>
+                        <input type="checkbox" value="Trazido pela família">
+                        trazido pela família
+                    </label>
+                    <label>
+                        <input type="checkbox" value="Trazido por terceiros">
+                        trazido por terceiros
+                    </label>
+                    <label>
+                        <input type="checkbox" value="Paciente encontra-se na unidade">
+                        paciente encontra-se na unidade
+                    </label>
+                </div>
+                <div class="flex flex-col pt-2" data-subsection="consciencia">
+                    <h1 class="text-xl  pb-3">Nível de consciência</h1>
+                    <label>
+                        <input type="checkbox" value="Alerta">
+                        alerta
+                    </label>
+                    <label>
+                        <input type="checkbox" value="Sonolento">
+                        sonolento
+                    </label>
+                    <label>
+                        <input type="checkbox" value="Letárgico">
+                        letárgico
+                    </label>
+                    <label>
+                        <input type="checkbox" value="Confuso">
+                        confuso
+                    </label>
+                    <label>
+                        <input type="checkbox" value="Desorientado">
+                        desorientado
+                    </label>
+                    <label>
+                        <input type="checkbox" value="Responsivo a comandos verbais">
+                        responsivo a comandos verbais
+                    </label>
+                    <label>
+                        <input type="checkbox" value="Responsivo a dor">
+                        responsivo a dor
+                    </label>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção 2: Face / pupilas / olhos -->
+        
+        <section class="w-full pt-3 flex flex-col items-center" data-section="face">
+            <div class="w-90 h-15 bg-white mx-5 shadow-lg/30 rounded-xl flex items-center  px-5 mt-2 mb-2 ">
+            <h1 class="text-xl  font-bold" data-section-title="Face / pupilas / olhos">Face / pupilas / olhos:</h1>
+        </div>
+            <div class="w-90 h-auto bg-white mx-5 shadow-lg/30 rounded-xl p-5">
+                <div data-subsection="face">
+                    <h1 class="text-xl ">Face</h1>
+                    <div class="flex flex-col pt-3">
+                        <label>
+                            <input type="checkbox" value="Simétrica">
+                            simétrica
+                        </label>
+                        <label>
+                            <input type="checkbox" value="Assimetria facial">
+                            assimetria facial
+                        </label>
+                        <label>
+                            <input type="checkbox" value="Sem sinais de trauma">
+                            sem sinais de trauma
+                        </label>
+                        <label>
+                            <input type="checkbox" value="Com escoriações">
+                            com escoriações
+                        </label>
+                        <label>
+                            <input type="checkbox" value="Com Hematomas">
+                            com Hematomas
+                        </label>
+                    </div>
+                </div>
+                <div class="flex flex-col pt-2" data-subsection="pupilas">
+                    <h1 class="text-xl ">Pupilas</h1>
+                    <div class="flex flex-col pt-3">
+                        <label>
+                            <input type="checkbox" value="Isocóricas">
+                            isocóricas
+                        </label>
+                        <label>
+                            <input type="checkbox" value="Anisocóricas">
+                            anisocóricas
+                        </label>
+                        <label>
+                            <input type="checkbox" value="Fotorreagentes">
+                            fotorreagentes
+                        </label>
+                        <label>
+                            <input type="checkbox" value="Pouco reativas">
+                            pouco reativas
+                        </label>
+                        <label>
+                            <input type="checkbox" value="Não reativas">
+                            não reativas
+                        </label>
+                    </div>
+                </div>
+                <div class="pt-2" data-subsection="olhos">
+                    <h1 class="text-xl ">Olhos</h1>
+                    <div class="flex flex-col pt-3">
+                        <label>
+                            <input type="checkbox" value="com mucosa ocular hidratada">
+                            com mucosa ocular hidratada
+                        </label>
+                        <label>
+                            <input type="checkbox" value="Ictéricos">
+                            ictéricos
+                        </label>
+                        <label>
+                            <input type="checkbox" value="com Lacrimejamento">
+                            com Lacrimejamento
+                        </label>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção 3: Ouvidos / nariz / boca / pescoço -->
+       
+        <section class="w-full pt-3 flex flex-col items-center" data-section="ouvidos">
+             <div class="w-90 h-15 bg-white mx-5 shadow-lg/30 rounded-xl flex items-center px-5 mt-2 mb-2">
+            <h1 class="text-xl  font-bold" data-section-title="Ouvidos / nariz / boca / pescoço">Ouvidos / nariz / boca / pescoço:</h1>
+        </div>
+            <div class="w-90 h-auto bg-white mx-5 shadow-lg/30 rounded-xl p-5">
+                <div data-subsection="ouvidos">
+                    <h1 class="text-xl ">Ouvidos</h1>
+                    <div class="flex flex-col pt-3">
+                        <label>
+                            <input type="checkbox" value="Sem secreção">
+                            sem secreção
+                        </label>
+                        <label>
+                            <input type="checkbox" value="Hipoacusia relatada">
+                            hipoacusia relatada
+                        </label>
+                        <label>
+                            <input type="checkbox" value="Otorragia (apenas descrição, sem causa)">
+                            otorragia (apenas descrição, sem causa)
+                        </label>
+                    </div>
+                </div>
+                <div class="flex flex-col pt-2" data-subsection="nariz">
+                    <h1 class="text-xl ">Nariz</h1>
+                    <div class="flex flex-col pt-3">
+                        <label>
+                            <input type="checkbox" value="Sem sangramentos">
+                            sem sangramentos
+                        </label>
+                        <label>
+                            <input type="checkbox" value="Congestão nasal">
+                            congestão nasal
+                        </label>
+                        <label>
+                            <input type="checkbox" value="Rinorreia (apenas descrição, sem causa)">
+                            rinorreia (apenas descrição, sem causa)
+                        </label>
+                    </div>
+                </div>
+                <div class="pt-2" data-subsection="boca">
+                    <h1 class="text-xl ">Boca</h1>
+                    <div class="flex flex-col pt-3">
+                        <label>
+                            <input type="checkbox" value="com mucosa hidratada">
+                            com mucosa hidratada
+                        </label>
+                        <label>
+                            <input type="checkbox" value="com mucosa ressecada">
+                            com mucosa ressecada
+                        </label>
+                        <label>
+                            <input type="checkbox" value="com presença de lesões">
+                            com presença de lesões
+                        </label>
+                        <label>
+                            <input type="checkbox" value="Boca limpa">
+                            boca limpa
+                        </label>
+                        <label>
+                            <input type="checkbox" value="Mau odor">
+                            mau odor
+                        </label>
+                    </div>
+                </div>
+                <div class="pt-2" data-subsection="pescoco">
+                    <h1 class="text-xl ">Pescoço</h1>
+                    <div class="flex flex-col pt-3">
+                        <label>
+                            <input type="checkbox" value="Livre de rigidez">
+                            livre de rigidez
+                        </label>
+                        <label>
+                            <input type="checkbox" value="com dor à palpação">
+                            com dor à palpação
+                        </label>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção 4: Torax / Respiração -->
+        
+        <section class="w-full pt-2 flex flex-col items-center" data-section="torax">
+            <div class="w-90 h-15 bg-white mx-5 shadow-lg/30 rounded-xl flex items-center px-5 mt-2 mb-2">
+            <h1 class="text-xl  font-bold" data-section-title="Torax / Respiração">Torax / Respiração:</h1>
+        </div>
+            <div class="w-90 h-auto bg-white mx-5 shadow-lg/30 rounded-xl p-5">
+                <div data-subsection="respiratorio">
+                    <h1 class="text-xl ">Padrão respiratório</h1>
+                    <div class="flex flex-col pt-3">
+                        <label>
+                            <input type="checkbox" value="Eupneico">
+                            eupneico
+                        </label>
+                        <label>
+                            <input type="checkbox" value="Taquipneico">
+                            taquipneico
+                        </label>
+                        <label>
+                            <input type="checkbox" value="Bradipneico">
+                            bradipneico
+                        </label>
+                        <label>
+                            <input type="checkbox" value="Dispneico">
+                            dispneico
+                        </label>
+                        <label>
+                            <input type="checkbox" value="Uso de musculatura acessória">
+                            uso de musculatura acessória
+                        </label>
+                        <label>
+                            <input type="checkbox" value="Expansão torácica simétrica">
+                            expansão torácica simétrica
+                        </label>
+                        <label>
+                            <input type="checkbox" value="Assimetria de expansão">
+                            assimetria de expansão
+                        </label>
+                    </div>
+                </div>
+                <div class="pt-2" data-subsection="cardiaco">
+                    <h1 class="text-xl ">Frequência cardíaca</h1>
+                    <div class="flex flex-col pt-3">
+                        <label>
+                            <input type="checkbox" value="Pulso regular">
+                            pulso regular
+                        </label>
+                        <label>
+                            <input type="checkbox" value="Pulso irregular">
+                            pulso irregular
+                        </label>
+                        <label>
+                            <input type="checkbox" value="Normocárdico">
+                            normocárdico
+                        </label>
+                        <label>
+                            <input type="checkbox" value="Taquicárdico">
+                            taquicárdico
+                        </label>
+                        <label>
+                            <input type="checkbox" value="Bradicárdico">
+                            bradicárdico
+                        </label>
+                    </div>
+                </div>
+                <div class="pt-2" data-subsection="perfusao">
+                    <h1 class="text-xl ">Perfusão</h1>
+                    <div class="flex flex-col pt-3">
+                        <label>
+                            <input type="checkbox" value="Boa perfusão">
+                            boa perfusão
+                        </label>
+                        <label>
+                            <input type="checkbox" value="Perfusão lenta">
+                            perfusão lenta
+                        </label>
+                        <label>
+                            <input type="checkbox" value="Extremidades frias">
+                            extremidades frias
+                        </label>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção 5: Abdômen -->
+        
+        <section class="w-full pt-2 flex flex-col items-center" data-section="abdomen">
+            <div class="w-90 h-15 bg-white mx-5 shadow-lg/30 rounded-xl flex items-center px-5 mt-2 mb-2">
+            <h1 class="text-xl  font-bold" data-section-title="Abdomem">Abdomem:</h1>
+        </div>
+            <div class="w-90 h-auto bg-white mx-5 shadow-lg/30 rounded-xl p-5">
+                <div data-subsection="formato">
+                    <h1 class="text-xl ">Formato</h1>
+                    <div class="flex flex-col pt-3">
+                        <label>
+                            <input type="checkbox" value="Plano">
+                            plano
+                        </label>
+                        <label>
+                            <input type="checkbox" value="Globoso">
+                            globoso
+                        </label>
+                        <label>
+                            <input type="checkbox" value="Distendido">
+                            distendido
+                        </label>
+                    </div>
+                </div>
+                <div class="pt-2" data-subsection="dor">
+                    <h1 class="text-xl ">Dor</h1>
+                    <div class="flex flex-col pt-3">
+                        <label>
+                            <input type="checkbox" value="Sem dor à palpitação">
+                            sem dor à palpitação
+                        </label>
+                        <label>
+                            <input type="checkbox" value="Dor difusa">
+                            dor difusa
+                        </label>
+                        <label>
+                            <input type="checkbox" value="Dor localizada">
+                            dor localizada
+                        </label>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção 6: Geniturinário -->
+       
+        <section class="w-full pt-2 flex flex-col items-center" data-section="geniturinario">
+             <div class="w-90 h-15 bg-white mx-5 shadow-lg/30 rounded-xl flex items-center px-5 mt-2 mb-2">
+            <h1 class="text-xl  font-bold" data-section-title="Geniturinário">Geniturinário:</h1>
+        </div>
+            <div class="w-90 h-auto bg-white mx-5 shadow-lg/30 rounded-xl p-5">
+                <div data-subsection="urinario">
+                    <h1 class="text-xl ">Eliminação urinária</h1>
+                    <div class="flex flex-col pt-3">
+                        <label>
+                            <input type="checkbox" value="Espontânea">
+                            espontânea
+                        </label>
+                        <label>
+                            <input type="checkbox" value="Reduzida">
+                            reduzida
+                        </label>
+                        <label>
+                            <input type="checkbox" value="Ausente">
+                            ausente
+                        </label>
+                        <label>
+                            <input type="checkbox" value="Disúria relatada">
+                            disúria relatada
+                        </label>
+                        <label>
+                            <input type="checkbox" value="SVD em uso">
+                            SVD em uso
+                        </label>
+                        <label>
+                            <input type="checkbox" value="Urina clara">
+                            urina clara
+                        </label>
+                        <label>
+                            <input type="checkbox" value="Urina concentrada">
+                            urina concentrada
+                        </label>
+                        <label>
+                            <input type="checkbox" value="Hematúria (apenas descrição)">
+                            hematúria (apenas descrição)
+                        </label>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção 7: Extremidades / Membros -->
+        
+        <section class="w-full pt-2 flex flex-col items-center" data-section="extremidades">
+            <div class="w-90 h-15 bg-white mx-5 shadow-lg/30 rounded-xl flex items-center px-5 mt-2 mb-2">
+            <h1 class="text-xl  font-bold" data-section-title="Extremidades / Membros">Extremidades / Membros:</h1>
+        </div>
+            <div class="w-90 h-auto bg-white mx-5 shadow-lg/30 rounded-xl p-5">
+                <div data-subsection="forca">
+                    <h1 class="text-xl ">Força</h1>
+                    <div class="flex flex-col pt-3">
+                        <label>
+                            <input type="checkbox" value="Preservada">
+                            preservada
+                        </label>
+                        <label>
+                            <input type="checkbox" value="Diminuída">
+                            diminuída
+                        </label>
+                        <label>
+                            <input type="checkbox" value="Ausência de movimentação">
+                            ausência de movimentação
+                        </label>
+                    </div>
+                </div>
+                <div class="pt-2" data-subsection="sensibilidade">
+                    <h1 class="text-xl ">Sensibilidade</h1>
+                    <div class="flex flex-col pt-3">
+                        <label>
+                            <input type="checkbox" value="Preservada">
+                            preservada
+                        </label>
+                        <label>
+                            <input type="checkbox" value="Reduzida">
+                            reduzida
+                        </label>
+                        <label>
+                            <input type="checkbox" value="Ausente">
+                            ausente
+                        </label>
+                    </div>
+                </div>
+                <div class="pt-2" data-subsection="edema">
+                    <h1 class="text-xl ">Edema</h1>
+                    <div class="flex flex-col pt-3">
+                        <label>
+                            <input type="checkbox" value="Ausente">
+                            ausente
+                        </label>
+                        <label>
+                            <input type="checkbox" value="Leve">
+                            leve
+                        </label>
+                        <label>
+                            <input type="checkbox" value="Moderado">
+                            moderado
+                        </label>
+                        <label>
+                            <input type="checkbox" value="Importante">
+                            importante
+                        </label>
+                    </div>
+                </div>
+                <div class="pt-2" data-subsection="pele">
+                    <h1 class="text-xl ">Pele</h1>
+                    <div class="flex flex-col pt-3">
+                        <label>
+                            <input type="checkbox" value="Íntegra">
+                            íntegra
+                        </label>
+                        <label>
+                            <input type="checkbox" value="Lesões">
+                            lesões
+                        </label>
+                        <label>
+                            <input type="checkbox" value="Escoriações">
+                            escoriações
+                        </label>
+                        <label>
+                            <input type="checkbox" value="Hematomas">
+                            hematomas
+                        </label>
+                        <label>
+                            <div class="flex items-center">
+                                <input type="checkbox" value="Úlceras por pressão estágio:">
+                                úlceras por pressão estágio:
+                                <input class="ml-2 border-1 w-10" type="text" data-input-associated="úlcera">
+                            </div>
+                        </label>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção 8: Deambulação / Mobilidade -->
+        
+        <section class="w-full pt-2 flex flex-col items-center" data-section="mobilidade">
+            <div class="w-90 h-15 bg-white mx-5 shadow-lg/30 rounded-xl flex items-center px-5 mt-2 mb-2">
+            <h1 class="text-xl  font-bold" data-section-title="Deambulação / Mobilidade">Deambulação / Mobilidade:</h1>
+        </div>
+            <div class="w-90 h-auto bg-white mx-5 shadow-lg/30 rounded-xl p-5">
+                <div data-subsection="mobilidade">
+                    <h1 class="text-xl ">Mobilidade</h1>
+                    <div class="flex flex-col pt-3">
+                        <label>
+                            <input type="checkbox" value="Deambula sem auxílio">
+                            deambula sem auxílio
+                        </label>
+                        <label>
+                            <input type="checkbox" value="Necessita apoio">
+                            necessita apoio
+                        </label>
+                        <label>
+                            <input type="checkbox" value="Restrito ao leito">
+                            restrito ao leito
+                        </label>
+                        <label>
+                            <input type="checkbox" value="Cadeira de rodas">
+                            cadeira de rodas
+                        </label>
+                    </div>
+                </div>
+                <div class="pt-2" data-subsection="marcha">
+                    <h1 class="text-xl ">Marcha</h1>
+                    <div class="flex flex-col pt-3">
+                        <label>
+                            <input type="checkbox" value="Estável">
+                            estável
+                        </label>
+                        <label>
+                            <input type="checkbox" value="Instável">
+                            instável
+                        </label>
+                        <label>
+                            <input type="checkbox" value="Claudicante">
+                            claudicante
+                        </label>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção 9: Dispositivo / Acessos -->
+        
+        <section class="w-full pt-2 flex flex-col items-center" data-section="dispositivos">
+            <div class="w-90 h-15 bg-white mx-5 shadow-lg/30 rounded-xl flex items-center px-5 mt-2 mb-2">
+            <h1 class="text-xl  font-bold" data-section-title="Dispositivo / Acessos">Dispositivo / Acessos:</h1>
+        </div>
+            <div class="w-90 h-auto bg-white mx-5 shadow-lg/30 rounded-xl p-5">
+                <div data-subsection="acesso-venoso">
+                    <h1 class="text-xl ">Acesso venoso</h1>
+                    <div class="flex flex-col pt-3">
+                        <label>
+                            <input type="checkbox" value="Sem acesso">
+                            sem acesso
+                        </label>
+                        <label>
+                            <input type="checkbox" value="Acesso periférico calibroso">
+                            acesso periférico calibroso
+                        </label>
+                        <label>
+                            <input type="checkbox" value="Acesso pérvio e fixado">
+                            acesso pérvio e fixado
+                        </label>
+                        <label>
+                            <input type="checkbox" value="Flebite">
+                            flebite
+                        </label>
+                    </div>
+                </div>
+                <div class="pt-2" data-subsection="dispositivos">
+                    <h1 class="text-xl ">Dispositivos</h1>
+                    <div class="flex flex-col pt-3">
+                        <div class="flex">
+                            <label>
+                                <input type="checkbox" value="O² sob cateter">
+                                O² sob cateter litros:
+                                <input class="ml-1 border-1 w-10 h-5" type="text" data-input-associated="oxigenio-cateter"> 
+                            </label>
+                        </div>
+                        <div class="flex">
+                            <label>
+                                <input type="checkbox" value="O² sob Mascara">
+                                O² sob Mascara litros:
+                                <input class="ml-1 border-1 w-10 h-5" type="text" data-input-associated="oxigenio-mascara"> 
+                            </label>
+                        </div>
+                        <label>
+                            <input type="checkbox" value="Monitorização contínua">
+                            monitorização contínua
+                        </label>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção 10: Comportamento / Comunicação -->
+        
+        <section class="w-full pt-2 flex flex-col items-center" data-section="comportamento">
+            <div class="w-90 h-15 bg-white mx-5 shadow-lg/30 rounded-xl flex items-center px-5 mt-2 mb-2">
+            <h1 class="text-xl  font-bold" data-section-title="Comportamento / Comunicação">Comportamento / Comunicação:</h1>
+        </div>
+            <div class="w-90 h-auto bg-white mx-5 shadow-lg/30 rounded-xl p-5">
+                <div data-subsection="comportamento">
+                    <h1 class="text-xl ">Comportamento</h1>
+                    <div class="flex flex-col pt-3">
+                        <label>
+                            <input type="checkbox" value="Calmo">
+                            calmo
+                        </label>
+                        <label>
+                            <input type="checkbox" value="Ansioso">
+                            ansioso
+                        </label>
+                        <label>
+                            <input type="checkbox" value="Agitado">
+                            agitado
+                        </label>
+                        <label>
+                            <input type="checkbox" value="Cooperativo">
+                            cooperativo
+                        </label>
+                        <label>
+                            <input type="checkbox" value="Não cooperativo">
+                            não cooperativo
+                        </label>
+                    </div>
+                </div>
+                <div class="pt-2" data-subsection="comunicacao">
+                    <h1 class="text-xl ">Comunicação</h1>
+                    <div class="flex flex-col pt-3">
+                        <label>
+                            <input type="checkbox" value="Clareza na fala">
+                            clareza na fala
+                        </label>
+                        <label>
+                            <input type="checkbox" value="Fala prejudicada">
+                            fala prejudicada
+                        </label>
+                        <label>
+                            <input type="checkbox" value="Afônico">
+                            afônico
+                        </label>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção 11: Observação final -->
+        <section class="w-full pt-2 flex flex-col items-center" data-section="observacao">
+            <div class="w-90 h-auto bg-white mx-5 shadow-lg/30 rounded-xl flex items-center px-5 mt-2 mb-2 p-5">
+                <h1>Paciente permanece em observação, orientado quanto aos cuidados.
+                    Permanece 
+                    <input class="mr-1" type="checkbox" value="estável">estável 
+                    <input class="mr-1" type="checkbox" value="instável">instável.
+                </h1>
+            </div>
+        </section>
+        <div class="flex flex-col items-center">
+        <button id="gerarEvolucaoBtn"
+            class="px-8 mt-4 py-4 rounded-full bg-gradient-to-r from-emerald-400 via-teal-500 to-cyan-500 text-white font-semibold shadow-lg hover:scale-105 transition-transform lg:w-60">
+            Gerar evolução
+        </button>
+        </div>
+        <hr class="my-4">
+
+        <div class="flex flex-col items-center">
+        <textarea id="resultado" rows="6" class="w-95 p-3 border-4 border-white rounded lg:w-150 " placeholder="A evolução aparecerá aqui..."></textarea>
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
